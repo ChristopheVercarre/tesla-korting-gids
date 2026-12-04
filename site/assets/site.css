@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  --background: #0a0a0a;
+  --card: #1a1a1a;
+  --border: #343434;
+  --text: #e2e2e2;
+  --muted: #b6b6b6;
+  font-family: system-ui, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+main, footer { max-width: 62rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
+.intro { text-align: center; padding-block: clamp(3rem, 8vw, 6rem) 2rem; }
+.brand { font-weight: 650; color: var(--muted); margin: 0; }
+h1, h2, h3 { color: white; text-wrap: balance; line-height: 1.18; }
+h1 { margin: .45em 0; font-size: clamp(2.4rem, 6vw, 4rem); letter-spacing: -.045em; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.15rem); letter-spacing: -.025em; }
+h3 { font-size: 1.2rem; margin: 1.6rem 0 .4rem; }
+p { margin: .55rem 0 1rem; }
+.lead { max-width: 41rem; margin: 0 auto 1.6rem; font-size: 1.15rem; }
+.disclosure { max-width: 38rem; margin: 1rem auto 0; color: var(--muted); font-size: .9rem; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover, button:hover { color: white; }
+.button { display: inline-block; border-radius: .55rem; background: white; color: var(--background); text-decoration: none; font-weight: 650; padding: .8rem 1.4rem; }
+.button:hover { background: var(--text); color: var(--background); }
+button { display: block; margin: .5rem auto 0; border: 0; background: transparent; color: var(--text); padding: .55rem; text-decoration: underline; text-underline-offset: .2em; font: inherit; cursor: pointer; }
+[hidden] { display: none; }
+:focus-visible { outline: 3px solid #88beff; outline-offset: 4px; }
+#copy-status { display: block; font-size: .875rem; overflow-wrap: anywhere; }
+section { margin-block: 3rem; }
+.steps { padding-left: 1.5rem; }
+.steps li { padding-left: .35rem; margin-block: .9rem; }
+.models { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+figure { margin: 0; overflow: hidden; border-radius: .75rem; background: var(--card); }
+figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+figcaption { padding: .8rem 1.2rem; font-size: 1.2rem; font-weight: 650; }
+footer { border-top: 1px solid var(--border); padding-block: 1.2rem 2rem; color: var(--muted); font-size: .9rem; }
