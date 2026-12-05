@@ -1,0 +1,816 @@
+{
+  "schema_version": 1,
+  "url": "https://mijnteslakorting.be",
+  "timestamp": "2026-12-05T08:28:50.455856+00:00",
+  "run_timestamp": "2026-12-05T08:28:50.455856+00:00",
+  "score": 87,
+  "band": "excellent",
+  "bot_blocks": [],
+  "error": null,
+  "score_version": 5,
+  "score_max": {
+    "google_ai": 20,
+    "robots": 14,
+    "schema": 14,
+    "content": 14,
+    "brand_entity": 12,
+    "meta": 11,
+    "llms": 6,
+    "signals": 6,
+    "ai_discovery": 3
+  },
+  "google_ai": {
+    "checked": true,
+    "points": 20,
+    "max_points": 20,
+    "final_url": "https://mijnteslakorting.be/",
+    "redirect_hops": 0,
+    "checks": [
+      {
+        "id": "G-INDEX",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "HTTP 200, indexable, Googlebot allowed",
+        "source_url": "https://developers.google.com/search/docs/essentials/technical",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-SNIPPET",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "No snippet restrictions",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-CANONICAL",
+        "status": "pass",
+        "points": 3,
+        "max_points": 3,
+        "evidence": "One absolute canonical matching the final URL",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-DATES",
+        "status": "pass",
+        "points": 2,
+        "max_points": 2,
+        "evidence": "Visible date consistent with structured data",
+        "source_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-BYLINE",
+        "status": "pass",
+        "points": 2,
+        "max_points": 2,
+        "evidence": "Author declared in structured data",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-LINKS",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "10 crawlable <a href> links",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-VIEWPORT",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "meta viewport present",
+        "source_url": "https://developers.google.com/search/docs/appearance/page-experience",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-SITEMAP",
+        "status": "pass",
+        "points": 1,
+        "max_points": 1,
+        "evidence": "Sitemap declared: https://mijnteslakorting.be/sitemap.xml",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "evidence_level": "google-official"
+      },
+      {
+        "id": "G-GENAI-CONTROL",
+        "status": "manual",
+        "points": 0,
+        "max_points": 0,
+        "evidence": "Check Search Console > Settings > Search generative AI control",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "evidence_level": "google-official"
+      }
+    ]
+  },
+  "checks": {
+    "robots_txt": {
+      "score": 14,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "found": true,
+        "bots_allowed": [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "PerplexityBot",
+          "Perplexity-User",
+          "Googlebot",
+          "Google-Extended",
+          "Google-CloudVertexBot",
+          "Bingbot",
+          "Applebot-Extended",
+          "cohere-ai",
+          "DuckAssistBot",
+          "Bytespider",
+          "meta-externalagent",
+          "Meta-ExternalFetcher",
+          "facebookexternalhit",
+          "Amazonbot",
+          "AI2Bot",
+          "AI2Bot-Dolma",
+          "xAI-Bot",
+          "Applebot",
+          "PetalBot",
+          "YouBot",
+          "CCBot"
+        ],
+        "bots_missing": [],
+        "bots_blocked": [],
+        "bots_partial": [],
+        "citation_bots_ok": true,
+        "crawl_delay": null,
+        "citation_bots_explicit": false,
+        "sitemaps": [
+          "https://mijnteslakorting.be/sitemap.xml"
+        ],
+        "status_code": 200
+      }
+    },
+    "llms_txt": {
+      "score": 6,
+      "max": 6,
+      "passed": true,
+      "details": {
+        "found": true,
+        "has_h1": true,
+        "has_description": true,
+        "has_sections": true,
+        "has_links": true,
+        "word_count": 112,
+        "has_full": true,
+        "sections_count": 3,
+        "links_count": 7,
+        "has_blockquote": true,
+        "has_optional_section": true,
+        "companion_files_hint": false,
+        "validation_warnings": [],
+        "blocked_by_cdn": false
+      }
+    },
+    "schema_jsonld": {
+      "score": 11,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "has_website": true,
+        "has_webapp": false,
+        "has_faq": true,
+        "has_visible_faq": true,
+        "found_types": [
+          "Person",
+          "WebSite",
+          "WebPage",
+          "FAQPage"
+        ]
+      }
+    },
+    "meta_tags": {
+      "score": 11,
+      "max": 11,
+      "passed": true,
+      "details": {
+        "has_title": true,
+        "has_description": true,
+        "has_canonical": true,
+        "has_og_title": true,
+        "has_og_description": true,
+        "has_og_image": true,
+        "og_type": "website",
+        "title_text": "MijnTeslaKorting | Tesla-referral in Belgi\u00eb",
+        "description_text": "Bekijk het Belgische referral-aanbod voor Model Y en Model 3. Lees hoe je het kopersvoordeel controleert en de link gebruikt v\u00f3\u00f3r je bestelt.",
+        "description_length": 141,
+        "title_length": 43,
+        "canonical_url": "https://mijnteslakorting.be/",
+        "x_robots_noindex": false,
+        "x_robots_tag": "",
+        "has_noai": false,
+        "noai_value": ""
+      }
+    },
+    "content": {
+      "score": 14,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "has_h1": true,
+        "heading_count": 6,
+        "has_numbers": true,
+        "has_links": true,
+        "word_count": 500,
+        "h1_text": "MijnTeslaKorting Wat krijg je bij je eerste Tesla in Belgi\u00eb?",
+        "numbers_count": 10,
+        "external_links_count": 8,
+        "has_heading_hierarchy": true,
+        "has_lists_or_tables": true,
+        "has_front_loading": true,
+        "images_alt_ok": true
+      }
+    },
+    "signals": {
+      "score": 5,
+      "max": 6,
+      "passed": true,
+      "details": {
+        "has_lang": true,
+        "lang_value": "nl-BE",
+        "has_rss": false,
+        "rss_url": "",
+        "has_freshness": true,
+        "freshness_date": "2026-12-05",
+        "freshness_valid": true
+      }
+    },
+    "ai_discovery": {
+      "score": 1,
+      "max": 3,
+      "passed": true,
+      "details": {
+        "has_well_known_ai": false,
+        "has_summary": true,
+        "has_faq": true,
+        "has_service": false,
+        "summary_valid": true,
+        "faq_count": 5,
+        "endpoints_found": 2,
+        "has_webmcp_declaration": false,
+        "webmcp_declared_tool_count": 0,
+        "has_markdown": false
+      }
+    },
+    "brand_entity": {
+      "score": 6,
+      "max": 12,
+      "passed": true,
+      "details": {
+        "brand_name_consistent": true,
+        "names_found": [
+          "MijnTeslaKortingWat krijg je bij je eerste Tesla in Belgi\u00eb?",
+          "MijnTeslaKorting",
+          "MijnTeslaKorting",
+          "MijnTeslaKorting"
+        ],
+        "primary_name": "MijnTeslaKorting",
+        "schema_desc_matches_meta": true,
+        "kg_pillar_count": 0,
+        "kg_pillar_urls": [],
+        "has_wikipedia": false,
+        "has_wikidata": false,
+        "has_linkedin": false,
+        "has_crunchbase": false,
+        "has_about_link": true,
+        "has_contact_info": false,
+        "has_geo_schema": false,
+        "has_hreflang": false,
+        "hreflang_count": 0,
+        "faq_depth": 5,
+        "has_recent_articles": false
+      }
+    },
+    "google_ai": {
+      "score": 20,
+      "max": 20,
+      "passed": true,
+      "details": {
+        "checked": true,
+        "points": 20,
+        "max_points": 20,
+        "final_url": "https://mijnteslakorting.be/",
+        "redirect_hops": 0,
+        "checks": [
+          {
+            "id": "G-INDEX",
+            "status": "pass",
+            "points": 5,
+            "max_points": 5,
+            "evidence": "HTTP 200, indexable, Googlebot allowed",
+            "source_url": "https://developers.google.com/search/docs/essentials/technical",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-SNIPPET",
+            "status": "pass",
+            "points": 5,
+            "max_points": 5,
+            "evidence": "No snippet restrictions",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-CANONICAL",
+            "status": "pass",
+            "points": 3,
+            "max_points": 3,
+            "evidence": "One absolute canonical matching the final URL",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-DATES",
+            "status": "pass",
+            "points": 2,
+            "max_points": 2,
+            "evidence": "Visible date consistent with structured data",
+            "source_url": "https://developers.google.com/search/docs/appearance/publication-dates",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-BYLINE",
+            "status": "pass",
+            "points": 2,
+            "max_points": 2,
+            "evidence": "Author declared in structured data",
+            "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-LINKS",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "10 crawlable <a href> links",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-VIEWPORT",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "meta viewport present",
+            "source_url": "https://developers.google.com/search/docs/appearance/page-experience",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-SITEMAP",
+            "status": "pass",
+            "points": 1,
+            "max_points": 1,
+            "evidence": "Sitemap declared: https://mijnteslakorting.be/sitemap.xml",
+            "source_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+            "evidence_level": "google-official"
+          },
+          {
+            "id": "G-GENAI-CONTROL",
+            "status": "manual",
+            "points": 0,
+            "max_points": 0,
+            "evidence": "Check Search Console > Settings > Search generative AI control",
+            "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+            "evidence_level": "google-official"
+          }
+        ]
+      }
+    }
+  },
+  "score_breakdown": {
+    "robots": 14,
+    "llms": 6,
+    "schema": 11,
+    "meta": 11,
+    "content": 14,
+    "signals": 5,
+    "ai_discovery": 1,
+    "brand_entity": 6,
+    "negative_penalty": -1,
+    "google_ai": 20
+  },
+  "recommendations": [
+    "Add sameAs links in Organization schema to Wikipedia, Wikidata, LinkedIn, or Crunchbase for Knowledge Graph disambiguation",
+    "Add address, telephone or contactPoint to Organization schema for entity validation",
+    "Add Organization JSON-LD schema with name, url, and logo",
+    "Keyword stuffing detected: 'model' at 3.8% density \u2014 diversify vocabulary",
+    "Create /.well-known/ai.txt to define AI crawler permissions",
+    "Create /ai/service.json to describe service capabilities for AI",
+    "Add RSS/Atom feed and link it in <head> with <link rel=\"alternate\" type=\"application/rss+xml\"> for AI discovery",
+    "Add potentialAction (SearchAction) to WebSite schema for AI agent discoverability",
+    "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+    "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support"
+  ],
+  "recommendations_by_category": {
+    "brand_entity": [
+      "Add sameAs links in Organization schema to Wikipedia, Wikidata, LinkedIn, or Crunchbase for Knowledge Graph disambiguation",
+      "Add address, telephone or contactPoint to Organization schema for entity validation"
+    ],
+    "schema": [
+      "Add Organization JSON-LD schema with name, url, and logo"
+    ],
+    "other": [
+      "Keyword stuffing detected: 'model' at 3.8% density \u2014 diversify vocabulary",
+      "Add potentialAction (SearchAction) to WebSite schema for AI agent discoverability",
+      "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+      "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support"
+    ],
+    "ai_discovery": [
+      "Create /.well-known/ai.txt to define AI crawler permissions",
+      "Create /ai/service.json to describe service capabilities for AI"
+    ],
+    "signals": [
+      "Add RSS/Atom feed and link it in <head> with <link rel=\"alternate\" type=\"application/rss+xml\"> for AI discovery"
+    ]
+  },
+  "webmcp": {
+    "readiness_level": "none",
+    "agent_ready": false,
+    "has_register_tool": false,
+    "has_tool_attributes": false,
+    "tool_count": 0,
+    "has_potential_action": false,
+    "potential_actions": [],
+    "has_labeled_forms": false,
+    "labeled_forms_count": 0,
+    "has_openapi": false,
+    "has_webmcp_declaration": false,
+    "declared_tool_count": 0
+  },
+  "negative_signals": {
+    "severity": "low",
+    "signals_found": 1,
+    "cta_density_high": false,
+    "cta_count": 0,
+    "has_popup_signals": false,
+    "is_thin_content": false,
+    "empty_links_count": 0,
+    "has_empty_links": false,
+    "broken_links_count": null,
+    "has_broken_links": null,
+    "broken_link_samples": [],
+    "links_checked_count": 0,
+    "links_check_truncated": false,
+    "has_keyword_stuffing": true,
+    "has_author_signal": true,
+    "boilerplate_ratio": 0.07,
+    "has_mixed_signals": false
+  },
+  "cdn_check": {
+    "checked": true,
+    "browser_status": 200,
+    "browser_content_length": 11284,
+    "bot_results": [
+      {
+        "bot": "GPTBot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "OAI-SearchBot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "PerplexityBot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Googlebot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "Applebot",
+        "status": 200,
+        "content_length": 11284,
+        "blocked": false,
+        "challenge_detected": false
+      }
+    ],
+    "any_blocked": false,
+    "block_pattern": "none",
+    "cdn_detected": "",
+    "cdn_headers": {
+      "server": "Netlify"
+    },
+    "error": ""
+  },
+  "js_rendering": {
+    "checked": true,
+    "raw_word_count": 495,
+    "raw_heading_count": 6,
+    "has_empty_root": false,
+    "has_noscript_content": false,
+    "framework_detected": "",
+    "js_dependent": false,
+    "details": "495 words and 6 headings found in raw HTML. Content is accessible without JavaScript."
+  },
+  "multimodal": {
+    "checked": true,
+    "total_images": 2,
+    "images_with_alt": 2,
+    "alt_coverage": 1.0,
+    "caption_count": 0,
+    "has_video": false,
+    "video_count": 0,
+    "has_video_schema": false,
+    "has_video_captions": false,
+    "has_audio": false,
+    "has_audio_schema": false,
+    "has_transcript": false,
+    "readiness_level": "good"
+  },
+  "trust_stack": {
+    "checked": true,
+    "technical": {
+      "name": "technical",
+      "label": "Technical Trust",
+      "score": 3,
+      "max_score": 5,
+      "signals_found": [
+        "HTTPS",
+        "HSTS"
+      ],
+      "signals_missing": [
+        "Content-Security-Policy header missing",
+        "X-Frame-Options header missing"
+      ],
+      "details": {}
+    },
+    "identity": {
+      "name": "identity",
+      "label": "Identity Trust",
+      "score": 3,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent",
+        "About page",
+        "Author identified"
+      ],
+      "signals_missing": [
+        "No contact information in schema",
+        "No Organization JSON-LD schema"
+      ],
+      "details": {}
+    },
+    "social": {
+      "name": "social",
+      "label": "Social Trust",
+      "score": 0,
+      "max_score": 5,
+      "signals_found": [],
+      "signals_missing": [
+        "No sameAs links in schema",
+        "No Knowledge Graph pillar links",
+        "No reviews or testimonials found",
+        "No social media profile links"
+      ],
+      "details": {}
+    },
+    "academic": {
+      "name": "academic",
+      "label": "Academic Trust",
+      "score": 2,
+      "max_score": 5,
+      "signals_found": [
+        "Numbers cited (10)",
+        "External sources (8 non-social links)"
+      ],
+      "signals_missing": [
+        "No links to authoritative sources (DOI, PubMed, Scholar)",
+        "No References/Sources section",
+        "No original research data patterns"
+      ],
+      "details": {
+        "authoritative_domains": [],
+        "statistics_count": 0,
+        "numbers_count": 10
+      }
+    },
+    "consistency": {
+      "name": "consistency",
+      "label": "Consistency Trust",
+      "score": 5,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent across title/H1/schema",
+        "No mixed signals",
+        "Schema description matches meta",
+        "dateModified present"
+      ],
+      "signals_missing": [],
+      "details": {}
+    },
+    "composite_score": 13,
+    "grade": "C",
+    "trust_level": "medium"
+  },
+  "prompt_injection": {
+    "checked": true,
+    "hidden_text_found": false,
+    "hidden_text_count": 0,
+    "hidden_text_samples": [],
+    "invisible_unicode_found": false,
+    "invisible_unicode_count": 0,
+    "llm_instruction_found": false,
+    "llm_instruction_count": 0,
+    "llm_instruction_samples": [],
+    "html_comment_injection_found": false,
+    "html_comment_injection_count": 0,
+    "html_comment_samples": [],
+    "monochrome_text_found": false,
+    "monochrome_text_count": 0,
+    "microfont_found": false,
+    "microfont_count": 0,
+    "data_attr_injection_found": false,
+    "data_attr_injection_count": 0,
+    "data_attr_samples": [],
+    "aria_hidden_injection_found": false,
+    "aria_hidden_injection_count": 0,
+    "aria_hidden_samples": [],
+    "ugc_surface_found": false,
+    "ugc_surface_samples": [],
+    "ugc_injection_risk": false,
+    "patterns_found": 0,
+    "severity": "clean",
+    "risk_level": "none"
+  },
+  "rag_chunk": {
+    "checked": true,
+    "total_sections": 6,
+    "sections_in_range": 1,
+    "avg_section_words": 75.8,
+    "has_definition_opening": false,
+    "heading_as_boundary_ratio": 1.0,
+    "anchor_sentences": 40,
+    "chunk_readiness_score": 58
+  },
+  "embedding_proximity": {
+    "checked": true,
+    "skipped_reason": "sentence-transformers not installed (pip install geo-optimizer-skill[embedding])",
+    "model_name": "",
+    "query_scores": [],
+    "avg_similarity": 0.0,
+    "top_similarity": 0.0,
+    "retrievable_chunks": 0,
+    "total_chunks": 0
+  },
+  "content_decay": {
+    "checked": true,
+    "signals": [
+      {
+        "decay_type": "temporal",
+        "text": "esla in Belgi\u00eb? Op 5 december 2026 toonde mijn Belgische referra",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "d Momentopname van 5 december 2026. Foto\u2019s en aanbod komen van d",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "laadkilometers? Op 5 december 2026 vermeldde de Belgische referr",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "arden nagekeken op 5 december 2026 . Lees de Belgische programma",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "price",
+        "text": "lde vragen Krijg ik \u20ac500 korting of gratis l",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      },
+      {
+        "decay_type": "price",
+        "text": "na geen korting van \u20ac500 op de aankoopprijs.",
+        "estimated_stale_days": 180,
+        "suggestion": "Add 'pricing as of [date]' or link to live pricing page"
+      }
+    ],
+    "earliest_decay_days": 180,
+    "decay_risk": "high",
+    "evergreen_score": 62
+  },
+  "platform_citation": {
+    "checked": true,
+    "platforms": [
+      {
+        "platform": "chatgpt",
+        "score": 63,
+        "strengths": [
+          "GPTBot allowed in robots.txt",
+          "llms.txt present",
+          "FAQ schema present",
+          "Well-structured content"
+        ],
+        "recommendations": [
+          "Add Organization schema for entity clarity"
+        ]
+      },
+      {
+        "platform": "perplexity",
+        "score": 65,
+        "strengths": [
+          "PerplexityBot allowed",
+          "llms.txt with links",
+          "Content freshness signals present",
+          "Substantial content depth",
+          "External links for source diversity"
+        ],
+        "recommendations": []
+      },
+      {
+        "platform": "google_ai",
+        "score": 83,
+        "strengths": [
+          "Googlebot allowed (feeds Search and AI Overviews)",
+          "Rich schema (3 types)",
+          "Complete meta tags",
+          "Open Graph tags present",
+          "Quality content structure",
+          "Content freshness signals present",
+          "Content available without JS (SSR-safe)",
+          "Descriptive image alt text"
+        ],
+        "recommendations": [
+          "Add sameAs links to social profiles and Wikipedia"
+        ]
+      }
+    ]
+  },
+  "context_window": {
+    "checked": true,
+    "total_words": 495,
+    "total_tokens_estimate": 643,
+    "front_loaded_ratio": 0.33,
+    "key_info_tokens": 117,
+    "filler_ratio": 0.01,
+    "optimal_for": [
+      "perplexity",
+      "chatgpt",
+      "claude"
+    ],
+    "truncation_risk": "low",
+    "context_efficiency_score": 72
+  },
+  "instruction_readiness": {
+    "checked": true,
+    "labeled_buttons": 2,
+    "unlabeled_buttons": 0,
+    "action_clarity_score": 100,
+    "total_inputs": 0,
+    "labeled_inputs": 0,
+    "typed_inputs": 0,
+    "form_readability_score": 100,
+    "nav_links": 10,
+    "stateful_urls": true,
+    "has_aria_live": false,
+    "has_error_roles": false,
+    "readiness_score": 75,
+    "readiness_level": "ready"
+  },
+  "http_status": 200,
+  "page_size": 11284,
+  "audit_duration_ms": 3802
+}
