@@ -1,0 +1,19 @@
+# MijnTeslaKorting
+
+> Onafhankelijke Nederlandstalige gids van Christophe Vercarre over het kopersvoordeel bij een eerste in aanmerking komende Tesla in België. Het aanbod op de homepage heeft een controledatum en kan wijzigen.
+
+## Gids
+
+- [Belgische referral-gids](https://mijnteslakorting.be/): aanbod per model, bestelstappen en antwoorden voor kopers.
+- [Over de uitgever](https://mijnteslakorting.be/about/): de rol van de verwijzer en de bronnen die de gids gebruikt.
+- [Volledige gids als tekst](https://mijnteslakorting.be/llms-full.txt): leesbare tekst van de homepage en de uitgeverspagina.
+
+## Primaire bronnen
+
+- [Belgische referralpagina](https://www.tesla.com/nl_be/referral/christophe45860): de originele uitnodiging en de actuele bestemmingen om te bestellen.
+- [Belgische programmavoorwaarden](https://www.tesla.com/nl_be/support/refer-and-earn): officiële uitleg over kopersvoordelen, limieten en eerdere aankopen.
+
+## Optional
+
+- [Samenvatting als JSON](https://mijnteslakorting.be/ai/summary.json)
+- [Veelgestelde vragen als JSON](https://mijnteslakorting.be/ai/faq.json)
