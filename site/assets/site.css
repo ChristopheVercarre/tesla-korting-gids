@@ -21,6 +21,12 @@ h3 { font-size: 1.2rem; margin: 1.6rem 0 .4rem; }
 p { margin: .55rem 0 1rem; }
 .lead { max-width: 41rem; margin: 0 auto 1.6rem; font-size: 1.15rem; }
 .disclosure { max-width: 38rem; margin: 1rem auto 0; color: var(--muted); font-size: .9rem; }
+.author-note { max-width: 34rem; margin: 2rem auto 0; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+.author-note p { margin: .35rem 0; }
+.author-note p:first-child { font-weight: 650; color: white; }
+.author-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem .65rem; margin: 1rem 0 0; }
+.author-photos img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; border-radius: .45rem; }
+.author-photos figcaption { grid-column: 1 / -1; color: var(--muted); font-size: .85rem; }
 a { color: inherit; text-underline-offset: .2em; }
 a:hover, button:hover { color: white; }
 .button { display: inline-block; border-radius: .55rem; background: white; color: var(--background); text-decoration: none; font-weight: 650; padding: .8rem 1.4rem; }
