@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --color-paper: #FFFFFF;
+  --color-paper-2: #e8eded;
+  --color-ink: #132226;
+  --color-ink-2: #324246;
+  --color-muted: #526165;
+  --color-rule: #b6c1c3;
+  --color-accent: #3E6AE1;
+  --color-accent-hover: #3055BB;
+  --color-accent-ink: var(--color-paper);
+  --color-focus: #174e6c;
+  --font-display: "Hedvig Letters Serif", Georgia, serif;
+  --font-body: "Geist", system-ui, sans-serif;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --section-gap: clamp(4rem, 8vw, 8rem);
+  --gutter: clamp(1.25rem, 4.5vw, 4rem);
+  --container: 1440px;
+  --text-display: clamp(3.25rem, 5.85vw, 5.5rem);
+  --text-section: clamp(2.25rem, 4vw, 3.75rem);
+  --text-title: clamp(1.5rem, 2.4vw, 2.25rem);
+  --text-lead: clamp(1.1rem, 1.45vw, 1.32rem);
+  --text-sm: .875rem;
+  --tracking-display: -.045em;
+  --radius-control: 3px;
+}

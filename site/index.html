@@ -48,7 +48,7 @@
             "author": { "@id": "https://mijnteslakorting.be/about/#christophe" },
             "inLanguage": "nl-BE",
             "spatialCoverage": { "@type": "Country", "name": "België" },
-            "dateModified": "2026-12-05",
+            "dateModified": "2026-12-06",
             "citation": ["https://www.tesla.com/nl_be/support/refer-and-earn", "https://www.tesla.com/nl_be/referral/christophe45860"]
           }
         ]
@@ -56,31 +56,51 @@
     </script>
   </head>
   <body>
-    <main>
-      <header class="intro">
-        <h1><span class="brand">MijnTeslaKorting</span> Wat krijg je bij je eerste Tesla in België?</h1>
-        <p class="lead">Via mijn Belgische referral-link kun je bij je eerste Model Y of Model 3 <strong>1.000 gratis Supercharging-kilometers</strong> krijgen. Open de link vóór je bestelt en controleer welk voordeel er bij jouw wagen staat.</p>
-        <a class="button" id="referral" href="https://www.tesla.com/nl_be/referral/christophe45860" rel="sponsored">Bekijk mijn referral bij Tesla</a>
-        <button id="copy-link" type="button" hidden>Kopieer de referral-link</button>
-        <span id="copy-status" role="status"></span>
-        <p class="disclosure">Als je via mijn link bestelt en aan de voorwaarden voldoet, kan ik ook een voordeel ontvangen.</p>
-        <div class="author-note" id="mijn-teslas">
-          <p>Een gids van <a href="/about/#christophe" rel="author">Christophe Vercarre</a></p>
-          <p>Ik ben sinds 2021 trouwe Tesla-klant. Ik reed eerst met een rode Model 3 en rijd nu met een blauwe Model Y.</p>
-          <figure class="author-photos">
-            <img src="/assets/rode-model-3.webp" alt="Een rode Tesla Model 3 van schuin vooraan gezien" width="800" height="431" loading="lazy">
-            <img src="/assets/blauwe-model-y.webp" alt="Een blauwe Tesla Model Y met zwarte velgen" width="800" height="600" loading="lazy">
-            <figcaption>Voorbeeldfoto’s van beide modellen · <a href="/about/#fotocredits">Fotocredits</a></figcaption>
+    <a class="skip" href="#main">Naar de inhoud</a>
+    <header class="masthead container">
+      <div class="masthead-inner">
+        <a class="wordmark" href="/">MijnTeslaKorting</a>
+        <nav aria-label="Hoofdnavigatie">
+          <a class="chapter-link" href="/#referralpagina">Modellen</a>
+          <a class="chapter-link" href="/#stappen">Zo werkt het</a>
+          <a class="chapter-link" href="/#vragen">Vragen</a>
+          <a class="about-link" href="/about/">Over de gids</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro container" aria-labelledby="intro-title">
+        <div class="opening-spread">
+          <div class="intro-copy">
+            <h1 id="intro-title">Je eerste Tesla in België?</h1>
+            <p class="lead">Bij je eerste Model Y of Model 3 kun je via mijn referral-link <strong>1.000 gratis Supercharging-kilometers</strong> krijgen.</p>
+            <div class="actions">
+              <a class="primary" id="referral" href="https://www.tesla.com/nl_be/referral/christophe45860" rel="sponsored">Bekijk mijn referral bij Tesla</a>
+              <button id="copy-link" type="button" aria-label="Kopieer de referral-link" hidden><span class="copy-icon" aria-hidden="true"></span>Kopieer link</button>
+            </div>
+            <span id="copy-status" role="status"></span>
+          </div>
+          <figure class="road-photo">
+            <div class="photo-frame">
+              <img src="assets/model-3-share.jpg" alt="Een rode Tesla Model 3 op de weg langs het water" width="1200" height="630" fetchpriority="high">
+            </div>
+            <figcaption>Tesla Model 3</figcaption>
           </figure>
         </div>
-      </header>
+        <div class="credit-line">
+          <p>Een gids van <a href="/about/#christophe" rel="author">Christophe Vercarre</a></p>
+          <p class="disclosure">Als je via mijn link bestelt en aan de voorwaarden voldoet, kan ik ook een voordeel ontvangen.</p>
+        </div>
+      </section>
 
-      <section id="referralpagina" aria-labelledby="aanbod">
-        <h2 id="aanbod">Bestel met de referral van Christophe</h2>
-        <p>Hieronder zie je de twee modellen van mijn Belgische referralpagina. Kies een nieuwe configuratie of bekijk wagens uit voorraad. De knoppen brengen je rechtstreeks naar de configurator of de voorraadlijst met mijn verwijzing.</p>
+      <section class="offer container" id="referralpagina" aria-labelledby="aanbod">
+        <div class="section-intro">
+          <h2 id="aanbod">Bestel met de referral van Christophe</h2>
+          <p>Stel je wagen samen of kies een nieuwe Tesla uit voorraad via mijn referral-link. Open de link vóór je bestelt en controleer welk voordeel er bij jouw wagen staat.</p>
+        </div>
         <div class="models">
           <article class="model-card">
-            <img src="assets/model-y.webp" alt="Zilverkleurige Model Y op een bergweg" width="1000" height="515">
+            <img src="assets/model-y.webp" alt="Zilverkleurige Model Y op een bergweg" width="1000" height="515" loading="lazy">
             <div class="model-heading"><h3>Model Y</h3><p>1.000 gratis Supercharging-kilometers</p></div>
             <div class="model-actions">
               <a href="https://www.tesla.com/nl_be/modely/design?referral=christophe45860&amp;redirect=no" rel="sponsored" aria-label="Configureer Model Y bij Tesla">Configureer Model Y</a>
@@ -99,34 +119,60 @@
         <p class="source">De foto’s en het aanbod bij deze twee bestelkaarten komen van <a href="https://www.tesla.com/nl_be/referral/christophe45860" rel="sponsored">mijn Belgische referralpagina bij Tesla</a>. Daar zie je welk voordeel geldt voor jouw bestelling.</p>
       </section>
 
-      <section aria-labelledby="stappen">
-        <h2 id="stappen">Hoe gebruik je de referral-link?</h2>
-        <ol class="steps">
-          <li><strong>Controleer je aankoopgeschiedenis.</strong> Het kopersvoordeel geldt bij je eerste aankoop van een product dat onder het programma valt. Heb je eerder zo’n product gehad? Lees dan ook de <a href="https://www.tesla.com/nl_be/support/refer-and-earn">Belgische voorwaarden voor kopers en eigenaars</a>.</li>
-          <li><strong>Kies je wagen via de link.</strong> Open de Belgische referralpagina, kies je model en start daar je bestelling. Je kunt zelf een nieuwe wagen samenstellen of een snel leverbare nieuwe wagen uit voorraad kiezen.</li>
-          <li><strong>Bekijk het voordeel vóór je bevestigt.</strong> Controleer of er bij de gekozen wagen een voordeel wordt getoond. Ontbreekt het? Vraag eerst bevestiging bij Tesla. Na het plaatsen van de bestelling kun je de link niet meer toevoegen.</li>
-        </ol>
+      <section class="instructions" aria-labelledby="stappen">
+        <div class="container reading-spread">
+          <h2 id="stappen">Hoe gebruik je de referral-link?</h2>
+          <ol class="steps">
+            <li><strong>Controleer je aankoopgeschiedenis.</strong> Het kopersvoordeel geldt bij je eerste aankoop van een product dat onder het programma valt. Heb je eerder zo’n product gehad? Lees dan ook de <a href="https://www.tesla.com/nl_be/support/refer-and-earn">Belgische voorwaarden voor kopers en eigenaars</a>.</li>
+            <li><strong>Kies je wagen via de link.</strong> Open de Belgische referralpagina, kies je model en start daar je bestelling. Je kunt zelf een nieuwe wagen samenstellen of een snel leverbare nieuwe wagen uit voorraad kiezen.</li>
+            <li><strong>Bekijk het voordeel vóór je bevestigt.</strong> Controleer of er bij de gekozen wagen een voordeel wordt getoond. Ontbreekt het? Vraag eerst bevestiging bij Tesla. Na het plaatsen van de bestelling kun je de link niet meer toevoegen.</li>
+          </ol>
+        </div>
       </section>
 
-      <section aria-labelledby="vragen">
+      <section class="author-note container" id="mijn-teslas" aria-labelledby="auteur">
+        <div class="author-copy">
+          <h2 id="auteur">Een gids van <a href="/about/#christophe" rel="author">Christophe Vercarre</a></h2>
+          <p>Ik ben sinds 2021 trouwe Tesla-klant. Ik reed eerst met een rode Model 3 en rijd nu met een blauwe Model Y.</p>
+        </div>
+        <figure class="author-photos">
+          <img src="assets/rode-model-3.webp" alt="Een rode Tesla Model 3 van schuin vooraan gezien" width="800" height="431" loading="lazy">
+          <img src="assets/blauwe-model-y.webp" alt="Een blauwe Tesla Model Y met zwarte velgen" width="800" height="600" loading="lazy">
+          <figcaption>Voorbeeldfoto’s van beide modellen. <a href="/about/#fotocredits">Fotocredits</a></figcaption>
+        </figure>
+      </section>
+
+      <section class="questions container" aria-labelledby="vragen">
         <h2 id="vragen">Veelgestelde vragen</h2>
         <dl class="faq">
-          <dt>Krijg ik €500 korting of gratis laadkilometers?</dt>
-          <dd>Het Belgische referralvoordeel voor Model Y en Model 3 bestaat uit 1.000 gratis Supercharging-kilometers. Je gebruikt die om je wagen op te laden bij Tesla Superchargers. Kijk op de referralpagina welk voordeel geldt vóór je bestelt.</dd>
-          <dt>Kan ik na mijn bestelling nog een referral-link toevoegen?</dt>
-          <dd>Nee. De verwijzing moet al bij het plaatsen van je bestelling zijn toegepast. Ook als je wagen pas over een paar weken geleverd wordt, kun je een bestaande bestelling achteraf niet aan een verwijzer koppelen.</dd>
-          <dt>Komt een wagen uit voorraad in aanmerking?</dt>
-          <dd>Een nieuwe Model Y of Model 3 uit de Belgische voorraad kan in aanmerking komen, net als een nieuwe wagen die je zelf configureert. Een gecertificeerde tweedehandswagen valt buiten het programma.</dd>
-          <dt>Waarom verschijnt er geen kopersvoordeel?</dt>
-          <dd>Controleer of je voor het eerst een in aanmerking komend product koopt en via de link bestelt. Een verwijzer kan maximaal 10 bestellingen per kalenderjaar toewijzen. Is die limiet bereikt, dan vervalt het kopersvoordeel voor verdere doorverwijzingen.</dd>
-          <dt>Waar zie ik mijn toegekende laadtegoed?</dt>
-          <dd>Open de Tesla-app, tik rechtsboven op het menu en kies ‘Opladen’ om je Supercharging-tegoed te bekijken. Volgens de Belgische programmavoorwaarden vervallen kopersvoordelen 12 maanden na toekenning.</dd>
+          <div class="faq-row">
+            <dt>Krijg ik €500 korting of gratis laadkilometers?</dt>
+            <dd>Het Belgische referralvoordeel voor Model Y en Model 3 bestaat uit 1.000 gratis Supercharging-kilometers. Je gebruikt die om je wagen op te laden bij Tesla Superchargers. Kijk op de referralpagina welk voordeel geldt vóór je bestelt.</dd>
+          </div>
+          <div class="faq-row">
+            <dt>Kan ik na mijn bestelling nog een referral-link toevoegen?</dt>
+            <dd>Nee. De verwijzing moet al bij het plaatsen van je bestelling zijn toegepast. Ook als je wagen pas over een paar weken geleverd wordt, kun je een bestaande bestelling achteraf niet aan een verwijzer koppelen.</dd>
+          </div>
+          <div class="faq-row">
+            <dt>Komt een wagen uit voorraad in aanmerking?</dt>
+            <dd>Een nieuwe Model Y of Model 3 uit de Belgische voorraad kan in aanmerking komen, net als een nieuwe wagen die je zelf configureert. Een gecertificeerde tweedehandswagen valt buiten het programma.</dd>
+          </div>
+          <div class="faq-row">
+            <dt>Waarom verschijnt er geen kopersvoordeel?</dt>
+            <dd>Controleer of je voor het eerst een in aanmerking komend product koopt en via de link bestelt. Een verwijzer kan maximaal 10 bestellingen per kalenderjaar toewijzen. Is die limiet bereikt, dan vervalt het kopersvoordeel voor verdere doorverwijzingen.</dd>
+          </div>
+          <div class="faq-row">
+            <dt>Waar zie ik mijn toegekende laadtegoed?</dt>
+            <dd>Open de Tesla-app, tik rechtsboven op het menu en kies ‘Opladen’ om je Supercharging-tegoed te bekijken. Volgens de Belgische programmavoorwaarden vervallen kopersvoordelen 12 maanden na toekenning.</dd>
+          </div>
         </dl>
       </section>
     </main>
-    <footer>
-      <p><a href="/about/">Over MijnTeslaKorting</a> · Onafhankelijke Belgische gids van Christophe Vercarre.</p>
-      <p><a href="https://www.tesla.com/nl_be/support/refer-and-earn">Lees de Belgische programmavoorwaarden</a>.</p>
+    <footer class="container">
+      <div class="footer-inner">
+        <p><a href="/about/">Over MijnTeslaKorting</a>. Onafhankelijke Belgische gids van Christophe Vercarre.</p>
+        <p><a href="https://www.tesla.com/nl_be/support/refer-and-earn">Belgische programmavoorwaarden</a></p>
+      </div>
     </footer>
   </body>
 </html>

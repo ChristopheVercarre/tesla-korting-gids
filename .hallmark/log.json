@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Photographic",
+  "theme": "studio",
+  "axes": "light/roman-serif/cool",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "colophon",
+  "imagery": "existing car photographs",
+  "photos": [
+   "model-3-share.jpg",
+   "model-y.webp",
+   "model-3.webp",
+   "rode-model-3.webp",
+   "blauwe-model-y.webp"
+  ],
+  "entry": "road photograph and referral invitation",
+  "fingerprint": "road photograph, offer, ordering guide, author, FAQ",
+  "sections": [
+   "intro",
+   "models",
+   "steps",
+   "author",
+   "faq"
+  ],
+  "signature": "the red Model 3 on the road facing the referral offer",
+  "waived": ["7b"],
+  "prompt": "Belgian referral guide for first-time buyers, automotive editorial using the existing photos",
+  "date": "2026-12-06"
+ }
+]

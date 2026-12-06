@@ -1,0 +1,16 @@
+{
+  "scanned": "2026-12-06",
+  "findings": {
+    "framework": "Static Dutch homepage and About page, scripts/build.py",
+    "fonts": "System UI in site/assets/site.css:8 before redesign",
+    "palette": "Dark grayscale, site/assets/site.css:1–7 before redesign",
+    "material": "Two model ordering images, two credited examples and a 1200 by 630 Model 3 social image",
+    "motion": "No animation framework"
+  },
+  "preserve": [
+    "Referral destinations, disclosure, FAQ answers, anchors, photo credits and static build"
+  ],
+  "introduce": [
+    "Studio editorial typography, lead photograph, mobile-first referral controls and publisher navigation"
+  ]
+}

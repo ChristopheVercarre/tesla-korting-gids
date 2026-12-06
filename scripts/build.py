@@ -73,7 +73,7 @@ def build():
 
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
-    shutil.copytree(SOURCE, OUTPUT)
+    shutil.copytree(SOURCE, OUTPUT, ignore=shutil.ignore_patterns(".hallmark"))
     (OUTPUT / "index.html").write_text(html, encoding="utf-8")
     ai = OUTPUT / "ai"
     ai.mkdir()
