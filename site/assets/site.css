@@ -98,13 +98,17 @@ figcaption, .source, .credit-line, .footer-inner { font-size: var(--text-sm); co
 .faq dd, .article-text { max-width: 62ch; color: var(--color-ink-2); }
 .footer-inner { justify-content: space-between; flex-wrap: wrap; gap: var(--space-lg); border-top: 1px solid var(--color-rule); border-bottom: 0; padding-block: var(--space-lg); }
 .about-title { padding-block: var(--section-gap) var(--space-2xl); }
+.about-title p { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-ink-2); }
 .about-article { border-top: 1px solid var(--color-rule); align-items: baseline; padding-block: var(--space-2xl); }
 .contents { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-xs); }
 .contents a { display: flex; align-items: center; min-height: 44px; font-size: var(--text-sm); }
 .about-article .article-text { max-width: 64ch; }
 .about-page .article-text h2 { font-size: clamp(2rem, 3.2vw, 3rem); max-width: 25ch; color: var(--color-ink); }
 .article-text h2 + p { margin-top: var(--space-lg); }
-.article-text p + h2 { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-rule); }
+.article-text :is(p, ul) + h2 { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-rule); }
+.article-text h3 { margin-block: var(--space-xl) var(--space-md); color: var(--color-ink); }
+.article-text ul { margin-block: var(--space-md) 0; padding-inline-start: 1.4em; }
+.article-text li + li { margin-top: var(--space-md); }
 .article-text p + p { margin-top: var(--space-md); }
 @media (max-width: 45rem) {
   .primary { padding-inline: var(--space-md); }
